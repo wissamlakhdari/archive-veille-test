@@ -1017,7 +1017,7 @@ function dessinerEdition(ed) {
   (src.echecs || []).forEach(function (e) { notes.push({ nom: e.nom, txt: "Non consultée lors de cette édition (" + e.raison + ").", warn: true }); });
   (src.remarques || []).forEach(function (r) {
     var i = r.indexOf(" : ");
-    notes.push(i > 0 ? { nom: r.slice(0, i), txt: maj(r.slice(i + 3)), warn: /inaccessible|Google Actualit/i.test(r) } : { nom: "Remarque", txt: r });
+    notes.push(i > 0 ? { nom: r.slice(0, i), txt: maj(r.slice(i + 3)), warn: /inaccessible|Google Actualit|n'a pas répondu/i.test(r) } : { nom: "Remarque", txt: r });
   });
   var tr = $("trans"); tr.textContent = "";
   tr.appendChild(el("span", "eyebrow", "Transparence")).style.color = "var(--muted)";
