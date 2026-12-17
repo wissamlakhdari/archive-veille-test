@@ -274,6 +274,12 @@ h1,h2,h3{text-wrap:balance;margin:0}
 .zero-toggle{display:flex;align-items:center;gap:8px;width:100%;padding:10px 12px;font-size:12.6px;color:var(--muted)}
 .zero-toggle span{margin-left:auto;transition:transform .3s var(--ease)}
 .zero-toggle[aria-expanded="true"] span{transform:rotate(90deg)}
+.verif{display:grid;gap:10px}
+.verif-toggle{display:flex;align-items:center;gap:8px;padding:6px 0;font-size:13px;color:var(--muted);background:none;border:0;cursor:pointer;justify-self:start}
+.verif-toggle span{transition:transform .3s var(--ease)}
+.verif-toggle[aria-expanded="true"] span{transform:rotate(90deg)}
+.verif-box{display:grid;gap:10px}
+.verif-box p{margin:0;font-size:13px;color:var(--muted)}
 .trans{background:var(--paper-2);border-radius:20px;padding:18px;display:grid;gap:10px;font-size:12.6px;color:var(--muted);line-height:1.5}
 .trans b{color:var(--text);font-size:13px;display:flex;gap:8px;align-items:center}
 .trans b i{width:8px;height:8px;border-radius:50%;background:var(--live)}
@@ -559,6 +565,7 @@ h1,h2,h3{text-wrap:balance;margin:0}
     <div class="notes-h"><span class="eyebrow">État de la collecte</span><h2 id="notes-t"></h2></div>
     <ul class="notes-l" id="notes-l"></ul>
     <div class="pdf-row" id="notes-pdf"></div>
+    <div class="verif" id="verif" hidden></div>
   </section>
 </main>
 
@@ -1033,6 +1040,22 @@ function dessinerEdition(ed) {
   if (ed.fiche_sources) { var a1 = el("a", "pdf", "Accès aux sources : méthode et état de chaque site"); lienExterne(a1, ed.fiche_sources); np.appendChild(a1); }
   if (ed.fiche_tri) { var a2 = el("a", "pdf", "Tri des articles : ce que l’IA a retenu ou écarté, et pourquoi"); lienExterne(a2, ed.fiche_tri); np.appendChild(a2); }
   np.hidden = !np.childNodes.length;
+
+  // sources muettes depuis 7 jours ou plus : section repliee, ouverte a la demande
+  var vf = $("verif"); vf.textContent = "";
+  var av = src.a_verifier || [];
+  vf.hidden = !av.length;
+  if (av.length) {
+    var vt = el("button", "verif-toggle"); vt.type = "button"; vt.setAttribute("aria-expanded", "false");
+    vt.appendChild(document.createTextNode("Sources à vérifier · " + av.length)); vt.appendChild(el("span", null, "›"));
+    var vb = el("div", "verif-box"); vb.hidden = true;
+    vb.appendChild(el("p", null, "Ces sources n’ont apporté aucun nouvel article depuis au moins 7 jours. Il peut s’agir d’une simple pause ; si cela dure, la page suivie a peut-être changé (voir le guide d’utilisation, « Une source donne toujours 0 article »)."));
+    var vl = el("ul", "notes-l");
+    av.forEach(function (x) { var li = el("li"); li.appendChild(el("b", null, x.nom)); li.appendChild(el("span", null, "Dernier nouvel article : " + x.depuis + " (" + x.jours + " jours). " + x.explication)); vl.appendChild(li); });
+    vb.appendChild(vl);
+    vt.addEventListener("click", function () { vb.hidden = !vb.hidden; vt.setAttribute("aria-expanded", String(!vb.hidden)); });
+    vf.appendChild(vt); vf.appendChild(vb);
+  }
 
   renderReading(false);
 }
