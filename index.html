@@ -1102,6 +1102,7 @@ function article(a, k, t, anc) {
   var h = el("h3"), u = safe(a.lien), ln = el(u ? "a" : "span", null, a.titre); if (u) lienExterne(ln, u); h.appendChild(ln); b.appendChild(h);
   var m = el("div", "art-m"); m.appendChild(el("span", null, a.source || ""));
   if (a.date) { m.appendChild(el("span", null, "·")); m.appendChild(el("span", "mono", a.date)); }
+  if (a.moteur) { m.appendChild(el("span", null, "·")); var vm = el("span", null, "via " + a.moteur + " Actualités"); vm.title = "Le site ne peut pas être lu directement : l’article a été trouvé par " + a.moteur + " Actualités."; m.appendChild(vm); }
   if (u) { m.appendChild(el("span", null, "·")); var r = el("a", null, "Lire l’article "); lienExterne(r, u); r.appendChild(el("span", null, "↗")); m.appendChild(r); }
   b.appendChild(m);
   if (a.resume) b.appendChild(el("p", null, a.resume));
@@ -1120,6 +1121,7 @@ function article(a, k, t, anc) {
       var li = el("li"); li.appendChild(el("span", null, (x.source || "") + " · "));
       var u2 = safe(x.lien), t2 = el(u2 ? "a" : "span", null, x.titre); if (u2) lienExterne(t2, u2); li.appendChild(t2);
       if (x.date) li.appendChild(el("span", null, " · " + x.date));
+      if (x.moteur) li.appendChild(el("span", null, " · via " + x.moteur + " Actualités"));
       if (x.voisin) li.appendChild(el("span", null, " · possiblement le même article"));
       ul.appendChild(li);
     });
