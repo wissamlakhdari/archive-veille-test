@@ -1090,10 +1090,11 @@ function article(a, k, t, anc) {
   var c = el("article", "art" + (a.suggestion ? " sugg" : "")); c.id = anc + "-" + (k + 1); c.style.setProperty("--c", t.c);
   c.appendChild(el("span", "art-n", String(k + 1).padStart(2, "0")));
   var b = el("div", "art-b");
-  if (a.suggestion || a.rattrapage || a.doute || a.sans_ia) {
+  if (a.suggestion || a.rattrapage || a.doute || a.sans_ia || a.deja_paru) {
     var bg = el("div", "badges");
     if (a.doute) { var db = el("span", "badge doute", "⚠ Possiblement hors sujet selon l’IA"); db.title = "L’article n’a pas pu être lu : l’IA l’a jugé sur son seul titre. Il est conservé car il contient vos mots-clés."; bg.appendChild(db); }
     if (a.suggestion) bg.appendChild(el("span", "badge", "✦ Suggestion IA · hors mots-clés"));
+    if (a.deja_paru) { var dpb = el("span", "badge rattr", "Sujet déjà paru le " + a.deja_paru); dpb.title = "Le même sujet a été envoyé dans une édition précédente, sous un autre titre ou par un autre journal."; bg.appendChild(dpb); }
     if (a.sans_ia) { var nb = el("span", "badge rattr", "Non vérifié par l’IA"); nb.title = "L’IA n’a pas répondu pour cet article : il est retenu sur ses seuls mots-clés."; bg.appendChild(nb); }
     if (a.rattrapage) { var rb = el("span", "badge rattr", "↺ Rattrapage" + (a.date ? " · publié le " + a.date : "")); rb.title = "Article publié pendant l’indisponibilité de la source, récupéré à son retour"; bg.appendChild(rb); }
     b.appendChild(bg);
