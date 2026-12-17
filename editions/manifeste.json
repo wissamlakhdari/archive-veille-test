@@ -1,5 +1,79 @@
 [
  {
+  "id": "2026-12-17-17h55",
+  "libelle": "jeudi 17 décembre 2026, 17 h 55",
+  "total": 14,
+  "date": "2026-12-17",
+  "heure": 17,
+  "minute": 55,
+  "horaire": "17 h 55",
+  "jour": 17,
+  "mois": "décembre",
+  "annee": 2026,
+  "jour_semaine": "jeudi",
+  "pdf": "pdf/2026-12-17-17h55.pdf",
+  "nb_sources": 43,
+  "themes": [
+   {
+    "nom": "Transition mobilité terrestre International",
+    "n": 2
+   },
+   {
+    "nom": "Transition transport Aviation International",
+    "n": 0
+   },
+   {
+    "nom": "Développement de l’industrie énergétique Algérie",
+    "n": 1
+   },
+   {
+    "nom": "Consommation énergétique Algérie",
+    "n": 1
+   },
+   {
+    "nom": "Transition énergétique Algérie",
+    "n": 0
+   },
+   {
+    "nom": "Concurrence Algérie",
+    "n": 0
+   },
+   {
+    "nom": "Réglementaire, juridique et institutionnel Algérie",
+    "n": 1
+   },
+   {
+    "nom": "Transition Technologique",
+    "n": 1
+   },
+   {
+    "nom": "Développement infrastructure de base Algérie",
+    "n": 2
+   },
+   {
+    "nom": "Développement industriel Algérie",
+    "n": 0
+   },
+   {
+    "nom": "Indicateurs économique Algérie",
+    "n": 0
+   },
+   {
+    "nom": "Mobilité et changement d’usage Algérie",
+    "n": 0
+   },
+   {
+    "nom": "Economie mondiale et géopolitique",
+    "n": 6
+   },
+   {
+    "nom": "Transition transport Marine International",
+    "n": 0
+   }
+  ],
+  "extrait": "Extrait de l'article : « Les voitures roulant à l'essence ou au diesel ont encore de beaux jours devant elles en Europe suite à la décision mardi du Parlement européen de surseoir à l'interdiction à partir de 2035 de la vente de…"
+ },
+ {
   "id": "2026-12-17-14h27",
   "libelle": "jeudi 17 décembre 2026, 14 h 27",
   "total": 4,
