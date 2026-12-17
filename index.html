@@ -1096,6 +1096,7 @@ function article(a, k, t, anc) {
       var li = el("li"); li.appendChild(el("span", null, (x.source || "") + " · "));
       var u2 = safe(x.lien), t2 = el(u2 ? "a" : "span", null, x.titre); if (u2) lienExterne(t2, u2); li.appendChild(t2);
       if (x.date) li.appendChild(el("span", null, " · " + x.date));
+      if (x.voisin) li.appendChild(el("span", null, " · possiblement le même article"));
       ul.appendChild(li);
     });
     lb.appendChild(ul);
