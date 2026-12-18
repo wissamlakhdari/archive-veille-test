@@ -1103,6 +1103,7 @@ function article(a, k, t, anc) {
   var m = el("div", "art-m"); m.appendChild(el("span", null, a.source || ""));
   if (a.date) { m.appendChild(el("span", null, "·")); m.appendChild(el("span", "mono", a.date)); }
   if (a.moteur) { m.appendChild(el("span", null, "·")); var vm = el("span", null, "via " + a.moteur + " Actualités"); vm.title = "Le site ne peut pas être lu directement : l’article a été trouvé par " + a.moteur + " Actualités."; m.appendChild(vm); }
+  if (a.ia) { m.appendChild(el("span", null, "·")); var ia = el("span", null, a.ia); ia.title = "Intelligence artificielle qui a trié l’article et rédigé son résumé (Groq : IA de secours, lorsque Gemini ne répond pas)."; m.appendChild(ia); }
   if (u) { m.appendChild(el("span", null, "·")); var r = el("a", null, "Lire l’article "); lienExterne(r, u); r.appendChild(el("span", null, "↗")); m.appendChild(r); }
   b.appendChild(m);
   if (a.resume) b.appendChild(el("p", null, a.resume));
