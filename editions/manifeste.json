@@ -1,5 +1,79 @@
 [
  {
+  "id": "2026-12-18-07h00",
+  "libelle": "vendredi 18 décembre 2026, 7 h",
+  "total": 5,
+  "date": "2026-12-18",
+  "heure": 7,
+  "minute": 0,
+  "horaire": "7 h",
+  "jour": 18,
+  "mois": "décembre",
+  "annee": 2026,
+  "jour_semaine": "vendredi",
+  "pdf": "pdf/2026-12-18-07h00.pdf",
+  "nb_sources": 43,
+  "themes": [
+   {
+    "nom": "Transition mobilité terrestre International",
+    "n": 0
+   },
+   {
+    "nom": "Transition transport Aviation International",
+    "n": 0
+   },
+   {
+    "nom": "Développement de l’industrie énergétique Algérie",
+    "n": 0
+   },
+   {
+    "nom": "Consommation énergétique Algérie",
+    "n": 0
+   },
+   {
+    "nom": "Transition énergétique Algérie",
+    "n": 0
+   },
+   {
+    "nom": "Concurrence Algérie",
+    "n": 0
+   },
+   {
+    "nom": "Réglementaire, juridique et institutionnel Algérie",
+    "n": 0
+   },
+   {
+    "nom": "Transition Technologique",
+    "n": 0
+   },
+   {
+    "nom": "Développement infrastructure de base Algérie",
+    "n": 0
+   },
+   {
+    "nom": "Développement industriel Algérie",
+    "n": 0
+   },
+   {
+    "nom": "Indicateurs économique Algérie",
+    "n": 0
+   },
+   {
+    "nom": "Mobilité et changement d’usage Algérie",
+    "n": 0
+   },
+   {
+    "nom": "Economie mondiale et géopolitique",
+    "n": 2
+   },
+   {
+    "nom": "Transition transport Marine International",
+    "n": 3
+   }
+  ],
+  "extrait": "Extrait de l'article : « Oil prices fell in early trade on Friday, but the main benchmarks were on track to rise 5% for the week as escalating attacks by ​Iran on tankers in the Middle East revived concerns about… »"
+ },
+ {
   "id": "2026-12-17-20h02",
   "libelle": "jeudi 17 décembre 2026, 20 h 02",
   "total": 10,
