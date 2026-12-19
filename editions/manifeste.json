@@ -1,5 +1,79 @@
 [
  {
+  "id": "2026-12-19-07h00",
+  "libelle": "samedi 19 décembre 2026, 7 h",
+  "total": 11,
+  "date": "2026-12-19",
+  "heure": 7,
+  "minute": 0,
+  "horaire": "7 h",
+  "jour": 19,
+  "mois": "décembre",
+  "annee": 2026,
+  "jour_semaine": "samedi",
+  "pdf": "pdf/2026-12-19-07h00.pdf",
+  "nb_sources": 43,
+  "themes": [
+   {
+    "nom": "Transition mobilité terrestre International",
+    "n": 0
+   },
+   {
+    "nom": "Transition transport Aviation International",
+    "n": 0
+   },
+   {
+    "nom": "Développement de l’industrie énergétique Algérie",
+    "n": 3
+   },
+   {
+    "nom": "Consommation énergétique Algérie",
+    "n": 0
+   },
+   {
+    "nom": "Transition énergétique Algérie",
+    "n": 0
+   },
+   {
+    "nom": "Concurrence Algérie",
+    "n": 0
+   },
+   {
+    "nom": "Réglementaire, juridique et institutionnel Algérie",
+    "n": 1
+   },
+   {
+    "nom": "Transition Technologique",
+    "n": 1
+   },
+   {
+    "nom": "Développement infrastructure de base Algérie",
+    "n": 1
+   },
+   {
+    "nom": "Développement industriel Algérie",
+    "n": 1
+   },
+   {
+    "nom": "Indicateurs économique Algérie",
+    "n": 3
+   },
+   {
+    "nom": "Mobilité et changement d’usage Algérie",
+    "n": 0
+   },
+   {
+    "nom": "Economie mondiale et géopolitique",
+    "n": 1
+   },
+   {
+    "nom": "Transition transport Marine International",
+    "n": 0
+   }
+  ],
+  "extrait": "Extrait de l'article : « Des organismes et des entreprises du secteur minier national ont signé, à Alger, cinq protocoles de coopération avec des organismes de la République d'Ouzbékistan, en présence du ministre des Mines… »"
+ },
+ {
   "id": "2026-12-18-20h02",
   "libelle": "vendredi 18 décembre 2026, 20 h 02",
   "total": 3,
