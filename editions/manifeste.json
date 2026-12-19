@@ -1,5 +1,79 @@
 [
  {
+  "id": "2026-12-19-17h55",
+  "libelle": "samedi 19 décembre 2026, 17 h 55",
+  "total": 3,
+  "date": "2026-12-19",
+  "heure": 17,
+  "minute": 55,
+  "horaire": "17 h 55",
+  "jour": 19,
+  "mois": "décembre",
+  "annee": 2026,
+  "jour_semaine": "samedi",
+  "pdf": "pdf/2026-12-19-17h55.pdf",
+  "nb_sources": 46,
+  "themes": [
+   {
+    "nom": "Transition mobilité terrestre International",
+    "n": 0
+   },
+   {
+    "nom": "Transition transport Aviation International",
+    "n": 0
+   },
+   {
+    "nom": "Développement de l’industrie énergétique Algérie",
+    "n": 0
+   },
+   {
+    "nom": "Consommation énergétique Algérie",
+    "n": 0
+   },
+   {
+    "nom": "Transition énergétique Algérie",
+    "n": 0
+   },
+   {
+    "nom": "Concurrence Algérie",
+    "n": 0
+   },
+   {
+    "nom": "Réglementaire, juridique et institutionnel Algérie",
+    "n": 1
+   },
+   {
+    "nom": "Transition Technologique",
+    "n": 0
+   },
+   {
+    "nom": "Développement infrastructure de base Algérie",
+    "n": 1
+   },
+   {
+    "nom": "Développement industriel Algérie",
+    "n": 0
+   },
+   {
+    "nom": "Indicateurs économique Algérie",
+    "n": 0
+   },
+   {
+    "nom": "Mobilité et changement d’usage Algérie",
+    "n": 1
+   },
+   {
+    "nom": "Economie mondiale et géopolitique",
+    "n": 0
+   },
+   {
+    "nom": "Transition transport Marine International",
+    "n": 0
+   }
+  ],
+  "extrait": "Le ministre des Affaires etrangeres Ahmed Attaf s'est entretenu le jeudi 17 decembre a Bruxelles avec le commissaire europeen Maros Sefcovic pour reclamer la revision de l'accord d'association entre l'Algerie et l'Union…"
+ },
+ {
   "id": "2026-12-19-17h01",
   "libelle": "samedi 19 décembre 2026, 17 h 01",
   "total": 4,
