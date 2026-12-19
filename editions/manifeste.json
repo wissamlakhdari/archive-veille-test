@@ -1,5 +1,79 @@
 [
  {
+  "id": "2026-12-19-17h01",
+  "libelle": "samedi 19 décembre 2026, 17 h 01",
+  "total": 4,
+  "date": "2026-12-19",
+  "heure": 17,
+  "minute": 1,
+  "horaire": "17 h 01",
+  "jour": 19,
+  "mois": "décembre",
+  "annee": 2026,
+  "jour_semaine": "samedi",
+  "pdf": "pdf/2026-12-19-17h01.pdf",
+  "nb_sources": 44,
+  "themes": [
+   {
+    "nom": "Transition mobilité terrestre International",
+    "n": 0
+   },
+   {
+    "nom": "Transition transport Aviation International",
+    "n": 0
+   },
+   {
+    "nom": "Développement de l’industrie énergétique Algérie",
+    "n": 0
+   },
+   {
+    "nom": "Consommation énergétique Algérie",
+    "n": 1
+   },
+   {
+    "nom": "Transition énergétique Algérie",
+    "n": 0
+   },
+   {
+    "nom": "Concurrence Algérie",
+    "n": 0
+   },
+   {
+    "nom": "Réglementaire, juridique et institutionnel Algérie",
+    "n": 0
+   },
+   {
+    "nom": "Transition Technologique",
+    "n": 0
+   },
+   {
+    "nom": "Développement infrastructure de base Algérie",
+    "n": 1
+   },
+   {
+    "nom": "Développement industriel Algérie",
+    "n": 1
+   },
+   {
+    "nom": "Indicateurs économique Algérie",
+    "n": 1
+   },
+   {
+    "nom": "Mobilité et changement d’usage Algérie",
+    "n": 0
+   },
+   {
+    "nom": "Economie mondiale et géopolitique",
+    "n": 0
+   },
+   {
+    "nom": "Transition transport Marine International",
+    "n": 0
+   }
+  ],
+  "extrait": "Extrait de l'article : « Les Douanes algérienne et tunisienne ont examiné, lors de la réunion de la Commission mixte de lutte contre la contrebande terrestre et la fraude commerciale, tenue en Tunisie, les moyens de… »"
+ },
+ {
   "id": "2026-12-19-10h17",
   "libelle": "samedi 19 décembre 2026, 10 h 17",
   "total": 4,
