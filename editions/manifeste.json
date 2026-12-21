@@ -1,5 +1,79 @@
 [
  {
+  "id": "2026-12-21-17h01",
+  "libelle": "lundi 21 décembre 2026, 17 h 01",
+  "total": 10,
+  "date": "2026-12-21",
+  "heure": 17,
+  "minute": 1,
+  "horaire": "17 h 01",
+  "jour": 21,
+  "mois": "décembre",
+  "annee": 2026,
+  "jour_semaine": "lundi",
+  "pdf": "pdf/2026-12-21-17h01.pdf",
+  "nb_sources": 43,
+  "themes": [
+   {
+    "nom": "Transition mobilité terrestre International",
+    "n": 0
+   },
+   {
+    "nom": "Transition transport Aviation International",
+    "n": 0
+   },
+   {
+    "nom": "Développement de l’industrie énergétique Algérie",
+    "n": 0
+   },
+   {
+    "nom": "Consommation énergétique Algérie",
+    "n": 0
+   },
+   {
+    "nom": "Transition énergétique Algérie",
+    "n": 0
+   },
+   {
+    "nom": "Concurrence Algérie",
+    "n": 0
+   },
+   {
+    "nom": "Réglementaire, juridique et institutionnel Algérie",
+    "n": 1
+   },
+   {
+    "nom": "Transition Technologique",
+    "n": 0
+   },
+   {
+    "nom": "Développement infrastructure de base Algérie",
+    "n": 2
+   },
+   {
+    "nom": "Développement industriel Algérie",
+    "n": 0
+   },
+   {
+    "nom": "Indicateurs économique Algérie",
+    "n": 2
+   },
+   {
+    "nom": "Mobilité et changement d’usage Algérie",
+    "n": 0
+   },
+   {
+    "nom": "Economie mondiale et géopolitique",
+    "n": 1
+   },
+   {
+    "nom": "Transition transport Marine International",
+    "n": 4
+   }
+  ],
+  "extrait": "La Banque d'Algérie a mis en service une nouvelle succursale à El Kantara, portant à soixante‑huit le nombre total de ses agences."
+ },
+ {
   "id": "2026-12-21-10h29",
   "libelle": "lundi 21 décembre 2026, 10 h 29",
   "total": 0,
