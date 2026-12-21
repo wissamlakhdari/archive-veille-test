@@ -1,5 +1,79 @@
 [
  {
+  "id": "2026-12-21-10h11",
+  "libelle": "lundi 21 décembre 2026, 10 h 11",
+  "total": 5,
+  "date": "2026-12-21",
+  "heure": 10,
+  "minute": 11,
+  "horaire": "10 h 11",
+  "jour": 21,
+  "mois": "décembre",
+  "annee": 2026,
+  "jour_semaine": "lundi",
+  "pdf": "pdf/2026-12-21-10h11.pdf",
+  "nb_sources": 46,
+  "themes": [
+   {
+    "nom": "Transition mobilité terrestre International",
+    "n": 0
+   },
+   {
+    "nom": "Transition transport Aviation International",
+    "n": 0
+   },
+   {
+    "nom": "Développement de l’industrie énergétique Algérie",
+    "n": 0
+   },
+   {
+    "nom": "Consommation énergétique Algérie",
+    "n": 0
+   },
+   {
+    "nom": "Transition énergétique Algérie",
+    "n": 0
+   },
+   {
+    "nom": "Concurrence Algérie",
+    "n": 0
+   },
+   {
+    "nom": "Réglementaire, juridique et institutionnel Algérie",
+    "n": 0
+   },
+   {
+    "nom": "Transition Technologique",
+    "n": 0
+   },
+   {
+    "nom": "Développement infrastructure de base Algérie",
+    "n": 0
+   },
+   {
+    "nom": "Développement industriel Algérie",
+    "n": 0
+   },
+   {
+    "nom": "Indicateurs économique Algérie",
+    "n": 1
+   },
+   {
+    "nom": "Mobilité et changement d’usage Algérie",
+    "n": 0
+   },
+   {
+    "nom": "Economie mondiale et géopolitique",
+    "n": 0
+   },
+   {
+    "nom": "Transition transport Marine International",
+    "n": 4
+   }
+  ],
+  "extrait": "L'Allemagne anticipe pour 2026 un recul de 3,9 pourcent de ses exportations vers l'Algérie, qui s'établissent tout de même à 2,0591 milliards d'euros selon Germany Trade & Invest, maintenant le pays dans le top 5 des marchés…"
+ },
+ {
   "id": "2026-12-21-07h00",
   "libelle": "lundi 21 décembre 2026, 7 h",
   "total": 18,
