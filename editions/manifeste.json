@@ -1,5 +1,79 @@
 [
  {
+  "id": "2026-12-25-08h00",
+  "libelle": "vendredi 25 décembre 2026, 8 h",
+  "total": 16,
+  "date": "2026-12-25",
+  "heure": 8,
+  "minute": 0,
+  "horaire": "8 h",
+  "jour": 25,
+  "mois": "décembre",
+  "annee": 2026,
+  "jour_semaine": "vendredi",
+  "pdf": "pdf/2026-12-25-08h00.pdf",
+  "nb_sources": 43,
+  "themes": [
+   {
+    "nom": "Transition mobilité terrestre International",
+    "n": 0
+   },
+   {
+    "nom": "Transition transport Aviation International",
+    "n": 0
+   },
+   {
+    "nom": "Développement de l’industrie énergétique Algérie",
+    "n": 2
+   },
+   {
+    "nom": "Consommation énergétique Algérie",
+    "n": 0
+   },
+   {
+    "nom": "Transition énergétique Algérie",
+    "n": 1
+   },
+   {
+    "nom": "Concurrence Algérie",
+    "n": 0
+   },
+   {
+    "nom": "Réglementaire, juridique et institutionnel Algérie",
+    "n": 1
+   },
+   {
+    "nom": "Transition Technologique",
+    "n": 1
+   },
+   {
+    "nom": "Développement infrastructure de base Algérie",
+    "n": 2
+   },
+   {
+    "nom": "Développement industriel Algérie",
+    "n": 2
+   },
+   {
+    "nom": "Indicateurs économique Algérie",
+    "n": 4
+   },
+   {
+    "nom": "Mobilité et changement d’usage Algérie",
+    "n": 0
+   },
+   {
+    "nom": "Economie mondiale et géopolitique",
+    "n": 1
+   },
+   {
+    "nom": "Transition transport Marine International",
+    "n": 2
+   }
+  ],
+  "extrait": "Le ministre Mourad Adjal a présidé, jeudi, une réunion du comité de coordination sectorielle consacrée au suivi de dossiers stratégiques du secteur énergétique, dont le stock stratégique, le partenariat avec General Electric (GE)…"
+ },
+ {
   "id": "2026-12-24-15h00",
   "libelle": "jeudi 24 décembre 2026, 15 h",
   "total": 11,
