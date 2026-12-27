@@ -1,5 +1,79 @@
 [
  {
+  "id": "2026-12-27-08h00",
+  "libelle": "dimanche 27 décembre 2026, 8 h",
+  "total": 13,
+  "date": "2026-12-27",
+  "heure": 8,
+  "minute": 0,
+  "horaire": "8 h",
+  "jour": 27,
+  "mois": "décembre",
+  "annee": 2026,
+  "jour_semaine": "dimanche",
+  "pdf": "pdf/2026-12-27-08h00.pdf",
+  "nb_sources": 43,
+  "themes": [
+   {
+    "nom": "Transition mobilité terrestre International",
+    "n": 0
+   },
+   {
+    "nom": "Transition transport Aviation International",
+    "n": 0
+   },
+   {
+    "nom": "Développement de l’industrie énergétique Algérie",
+    "n": 3
+   },
+   {
+    "nom": "Consommation énergétique Algérie",
+    "n": 0
+   },
+   {
+    "nom": "Transition énergétique Algérie",
+    "n": 0
+   },
+   {
+    "nom": "Concurrence Algérie",
+    "n": 0
+   },
+   {
+    "nom": "Réglementaire, juridique et institutionnel Algérie",
+    "n": 1
+   },
+   {
+    "nom": "Transition Technologique",
+    "n": 0
+   },
+   {
+    "nom": "Développement infrastructure de base Algérie",
+    "n": 1
+   },
+   {
+    "nom": "Développement industriel Algérie",
+    "n": 3
+   },
+   {
+    "nom": "Indicateurs économique Algérie",
+    "n": 5
+   },
+   {
+    "nom": "Mobilité et changement d’usage Algérie",
+    "n": 0
+   },
+   {
+    "nom": "Economie mondiale et géopolitique",
+    "n": 0
+   },
+   {
+    "nom": "Transition transport Marine International",
+    "n": 0
+   }
+  ],
+  "extrait": "L'industrie européenne et italienne fait face à une forte vulnérabilité énergétique marquée par une inflation et des hausses massives des coûts de l'électricité et du gaz, contraignant plusieurs entreprises sidérurgiques à…"
+ },
+ {
   "id": "2026-12-26-15h00",
   "libelle": "samedi 26 décembre 2026, 15 h",
   "total": 2,
