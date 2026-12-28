@@ -1,5 +1,79 @@
 [
  {
+  "id": "2026-12-28-08h00",
+  "libelle": "lundi 28 décembre 2026, 8 h",
+  "total": 16,
+  "date": "2026-12-28",
+  "heure": 8,
+  "minute": 0,
+  "horaire": "8 h",
+  "jour": 28,
+  "mois": "décembre",
+  "annee": 2026,
+  "jour_semaine": "lundi",
+  "pdf": "pdf/2026-12-28-08h00.pdf",
+  "nb_sources": 43,
+  "themes": [
+   {
+    "nom": "Transition mobilité terrestre International",
+    "n": 0
+   },
+   {
+    "nom": "Transition transport Aviation International",
+    "n": 0
+   },
+   {
+    "nom": "Développement de l’industrie énergétique Algérie",
+    "n": 1
+   },
+   {
+    "nom": "Consommation énergétique Algérie",
+    "n": 0
+   },
+   {
+    "nom": "Transition énergétique Algérie",
+    "n": 0
+   },
+   {
+    "nom": "Concurrence Algérie",
+    "n": 0
+   },
+   {
+    "nom": "Réglementaire, juridique et institutionnel Algérie",
+    "n": 2
+   },
+   {
+    "nom": "Transition Technologique",
+    "n": 1
+   },
+   {
+    "nom": "Développement infrastructure de base Algérie",
+    "n": 4
+   },
+   {
+    "nom": "Développement industriel Algérie",
+    "n": 0
+   },
+   {
+    "nom": "Indicateurs économique Algérie",
+    "n": 2
+   },
+   {
+    "nom": "Mobilité et changement d’usage Algérie",
+    "n": 1
+   },
+   {
+    "nom": "Economie mondiale et géopolitique",
+    "n": 0
+   },
+   {
+    "nom": "Transition transport Marine International",
+    "n": 5
+   }
+  ],
+  "extrait": "La filiale SAIEG du groupe Sonelgaz a exposé ses compétences industrielles à une délégation officielle togolaise afin d'examiner de potentielles synergies dans le secteur énergétique."
+ },
+ {
   "id": "2026-12-27-15h00",
   "libelle": "dimanche 27 décembre 2026, 15 h",
   "total": 6,
